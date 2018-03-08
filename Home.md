@@ -6,4 +6,4 @@
 
 
 
-__Última revisão: 08/03/2018 @gvms23.
+_ Última revisão: 08/03/2018 @gvms23._
