@@ -3,3 +3,7 @@
 * 6º e 7º Semestres do curso de **Ciência da Computação**.
 
 ### Nesse documento haverá as especificações e metodologias utilizadas no projeto.
+
+
+
+__Última revisão: 08/03/2018 @gvms23.
